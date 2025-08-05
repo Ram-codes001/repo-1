@@ -1,2 +1,2 @@
 # repo-1
-This is my first program in blue j
+This is my first repo 1 
